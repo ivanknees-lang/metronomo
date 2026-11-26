@@ -1,0 +1,2 @@
+45998ffbe4511311e8c31817ace6b539cba1ca29544dde91c1b1ee0cb6c89b58  Android/Metronomo-Android.apk
+f461d36b97e5ea494062b705ec0dbf2737beaaf4f2b373641fdb69853004f1bc  macOS/Metronomo-macOS.dmg
