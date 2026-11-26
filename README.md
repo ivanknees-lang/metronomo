@@ -23,8 +23,6 @@ Un metrónomo minimalista para explorar el pulso, el compás y sus subdivisiones
 - Cinco timbres, elegibles por separado para pulso y subdivisión.
 - Tap MIDI y funcionamiento sin Internet.
 
-El pulso conserva su duración. Por ejemplo: a 60 pulsos por minuto, cada pulso dura un segundo; al elegir 4 subdivisiones por pulso, suenan cuatro golpes dentro de ese segundo. Los ataques coincidentes se funden en uno solo.
-
 ## Estado de las pruebas
 
 Se verificaron los instaladores y se probaron los tiempos y coincidencias del motor de audio. La versión Android aún requiere pruebas en dispositivos físicos y con instrumentos MIDI.
